@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+
+# The sample's database, created at startup
+app.db*
